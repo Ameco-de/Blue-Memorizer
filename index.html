@@ -2,9 +2,10 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="width=device-width, initial-scale=1.0,#000000">
     <title>Blue Memorizer</title>
     <link rel="icon" type="image/png" href="Assets/Azusa.png">
+    <link rel="manifest" href="/manifest.json" />
     <link rel="stylesheet" href="graphics.css">
     <script src="main.js" defer></script>
 </head>
@@ -23,5 +24,7 @@
     </div>
     <div class="debug"><p id="a"> pattern </p><p id="b"> ur pattern</p></div>
     <div id="Counter"> <p id="Round_num"> Round 1</p> <div id="bar"><div id="prog"></div></div> </div> 
+    <script> if ("serviceWorker" in navigator) {navigator.serviceWorker.register("/sw.js");}
+    </script>
 </body>
 </html>

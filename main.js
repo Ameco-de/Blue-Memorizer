@@ -237,7 +237,7 @@ function SayDialogue(text, speed) {
     main();
 }
 
-PlayMusic("Musaic/Luminous Memory.mp3",0.3);
+PlayMusic("Music/Luminous Memory.mp3",0.3);
 function PlayMusic(src,volume){
     Music.volume = volume;
     Music.currentTime = 0;
